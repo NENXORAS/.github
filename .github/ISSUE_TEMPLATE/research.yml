@@ -1,0 +1,78 @@
+﻿name: NENXORAS Research
+description: Track research, investigation, evaluation, or technical discovery.
+title: "[RESEARCH] "
+labels: []
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## NENXORAS Research
+
+        Use this form when a decision requires investigation before implementation.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Research Question
+      description: What must be investigated or determined?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Explain why this research is needed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objectives
+    attributes:
+      label: Research Objectives
+      placeholder: |
+        - Evaluate...
+        - Compare...
+        - Determine...
+    validations:
+      required: true
+
+  - type: textarea
+    id: candidates
+    attributes:
+      label: Technologies or Alternatives
+      description: List relevant technologies, approaches, or alternatives.
+    validations:
+      required: false
+
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Evaluation Criteria
+      placeholder: |
+        - Security
+        - Maintainability
+        - Cost
+        - Portability
+        - Performance
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Expected Deliverables
+      placeholder: |
+        - Research findings
+        - Recommendation
+        - ADR if required
+    validations:
+      required: true
+
+  - type: textarea
+    id: documentation
+    attributes:
+      label: Related Documentation
+    validations:
+      required: false

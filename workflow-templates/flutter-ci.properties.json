@@ -1,0 +1,8 @@
+﻿{
+  "name": "NENXORAS Flutter CI",
+  "description": "Standard Flutter and Dart CI workflow for NENXORAS client applications.",
+  "iconName": "octicon workflow",
+  "categories": [
+    "Dart"
+  ]
+}

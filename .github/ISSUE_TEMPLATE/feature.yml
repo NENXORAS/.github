@@ -1,0 +1,79 @@
+﻿name: NENXORAS Feature
+description: Propose or define a new NENXORAS capability.
+title: "[FEATURE] "
+labels: []
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## NENXORAS Feature
+
+        Use this form for new functionality or significant capability expansion.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe the proposed capability.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Need
+      description: What problem does this feature address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the intended behavior or implementation direction.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      placeholder: |
+        - Included capability
+        - Included capability
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Describe other approaches considered, if applicable.
+    validations:
+      required: false
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      placeholder: None
+    validations:
+      required: true
+
+  - type: textarea
+    id: documentation
+    attributes:
+      label: Related Documentation
+    validations:
+      required: false

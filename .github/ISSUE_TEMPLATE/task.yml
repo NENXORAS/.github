@@ -1,0 +1,111 @@
+﻿name: NENXORAS Task
+description: Create a structured task for the NENXORAS development roadmap.
+title: "[TASK] "
+labels: []
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## NENXORAS Task
+
+        Use this form for implementation, configuration, operational, historical, or roadmap work within the NENXORAS ecosystem.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Briefly describe the task and why it is needed.
+      placeholder: Describe the work to be completed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: Define the intended result.
+      placeholder: What should be achieved when this task is complete?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Define what is included in this task.
+      placeholder: |
+        - Item 1
+        - Item 2
+        - Item 3
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: List the concrete outputs expected from this task.
+      placeholder: |
+        - Deliverable 1
+        - Deliverable 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Define the conditions required for completion.
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+        - [ ] Criterion 3
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Identify prerequisite work, decisions, repositories, or documents.
+      placeholder: |
+        None
+
+        or
+
+        - Dependency 1
+        - Dependency 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: documentation
+    attributes:
+      label: Related Documentation
+      description: Reference relevant NENXORAS documentation or repository paths.
+      placeholder: |
+        - docs/...
+        - README.md
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Add historical context, technical notes, decisions, or additional information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: readiness
+    attributes:
+      label: Readiness Checklist
+      options:
+        - label: The task scope is clearly defined.
+          required: true
+        - label: Acceptance criteria are defined.
+          required: true
+        - label: Dependencies have been identified.
+          required: true

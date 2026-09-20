@@ -1,0 +1,8 @@
+﻿{
+  "name": "NENXORAS Python CI",
+  "description": "Standard Python CI workflow for NENXORAS backend and Python-based repositories.",
+  "iconName": "octicon workflow",
+  "categories": [
+    "Python"
+  ]
+}

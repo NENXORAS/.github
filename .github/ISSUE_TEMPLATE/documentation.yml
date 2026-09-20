@@ -1,0 +1,68 @@
+﻿name: NENXORAS Documentation
+description: Create, update, review, or restructure NENXORAS documentation.
+title: "[DOCS] "
+labels: []
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## NENXORAS Documentation
+
+        Use this form for authoritative documentation work.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Documentation Summary
+      description: Describe the documentation work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What should the documentation establish or clarify?
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected
+    attributes:
+      label: Affected Documents
+      placeholder: |
+        - docs/example.adoc
+        - README.adoc
+    validations:
+      required: true
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: Required Changes
+      placeholder: |
+        - Add...
+        - Update...
+        - Review...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Content is complete.
+        - [ ] Cross-references work.
+        - [ ] Preview renders correctly.
+        - [ ] Documentation index is updated when required.
+    validations:
+      required: true
+
+  - type: textarea
+    id: related
+    attributes:
+      label: Related Requirements or ADRs
+    validations:
+      required: false
