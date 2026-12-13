@@ -2,6 +2,8 @@
 
 **Research, Development & Innovation**
 
+*A space for everyone to learn, research, create, and innovate.*
+
 NENXORAS is an early-stage technology initiative exploring accessible, cost-effective engineering research, experimentation and prototyping.
 
 Our direction brings software and physical engineering together to develop technology and explore sustainable access to research infrastructure.
