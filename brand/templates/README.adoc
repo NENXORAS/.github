@@ -1,0 +1,11 @@
+= NENXORAS Official Brand Templates v1.0
+
+Reusable editable templates: Official Letterhead (.docx), Official Document (.docx), Official Presentation (.pptx).
+
+Visual baseline: navy #111827, blue #536BFF, white, NENXORAS logo, serif letter body and sans-serif headings.
+
+Slogan: A space for everyone to learn, research, create, and innovate.
+
+Use Spanish for personal correspondence and English for institutional documentation. Replace placeholders before distribution. Do not store personal founder correspondence or signed agreements in this public repository.
+
+Binary Office files are pending upload; this catalog is not a substitute for those files.
